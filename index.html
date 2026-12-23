@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>費半重挫 × 資金緊縮對決｜強勢股七檔紀律 × 牧德與 29 家法說紅隊戰情室（2026-12-23）</title>
+<style>
+  :root {
+    --bg: #070e1b;
+    --bg2: #0f172a;
+    --card: #121d33;
+    --card2: #192844;
+    --bd: #283b5f;
+    --txt: #f1f5f9;
+    --muted: #94a3b8;
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.14);
+    --green: #10b981;
+    --green-soft: rgba(16, 185, 129, 0.14);
+    --red: #f43f5e;
+    --red-soft: rgba(244, 63, 94, 0.14);
+    --blue: #38bdf8;
+    --blue-soft: rgba(56, 189, 248, 0.14);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167, 139, 250, 0.14);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at 12% 0%, #172748 0%, var(--bg) 52%);
+    color: var(--txt);
+    font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 100vh;
+    line-height: 1.5;
+  }
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1760px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 14px 16px 36px;
+    gap: 12px;
+  }
+  .topbar {
+    background: linear-gradient(135deg, #0c1528 0%, #162646 100%);
+    border: 1px solid var(--bd);
+    border-top: 4px solid var(--amber);
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .top-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand { min-width: 0; flex: 1 1 360px; }
+  .eyebrow {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--amber);
+    letter-spacing: 0.4px;
+  }
+  .badge-tag {
+    background: var(--violet-soft);
+    border: 1px solid rgba(167, 139, 250, 0.55);
+    color: #ddd6fe;
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+  }
+  .brand h1 {
+    margin: 4px 0 0;
+    font-size: clamp(19px, 2vw, 26px);
+    line-height: 1.25;
+  }
+  .brand p {
+    margin: 3px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .top-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .verdict-pill {
+    background: var(--red-soft);
+    border: 1px solid var(--red);
+    color: #fecdd3;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    border: 1px solid var(--bd);
+    background: var(--card2);
+    color: var(--txt);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 9px;
+    text-decoration: none;
+    transition: background .15s, border-color .15s;
+    font-family: inherit;
+  }
+  .btn:hover { background: #26395c; border-color: var(--blue); }
+  .btn-primary { background: #0284c7; border-color: #38bdf8; }
+  .btn-primary:hover { background: #0369a1; }
+  .btn-amber { background: var(--amber-soft); border-color: var(--amber); color: #fde68a; }
+  .btn-amber:hover { background: rgba(245, 158, 11, 0.25); }
+
+  .audio-drawer {
+    display: none;
+    background: #0a1222;
+    border: 1px solid var(--bd);
+    border-radius: 11px;
+    padding: 12px 14px;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .audio-drawer.open { display: flex; }
+  .audio-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .track-switch { display: flex; flex-wrap: wrap; gap: 8px; }
+  .track-btn {
+    cursor: pointer;
+    border: 1px solid var(--bd);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-family: inherit;
+    transition: all .15s;
+  }
+  .track-btn.active {
+    background: var(--amber-soft);
+    border-color: var(--amber);
+    color: #fde68a;
+  }
+  .audio-desc { font-size: 12.5px; color: #cbd5e1; margin: 0; }
+  audio { width: 100%; height: 38px; border-radius: 8px; }
+
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .kpi-card {
+    background: rgba(18, 29, 51, 0.88);
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    padding: 9px 11px;
+    min-width: 0;
+  }
+  .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+  .kpi-val { font-size: clamp(16px, 1.3vw, 20px); font-weight: 800; margin-top: 2px; word-break: break-word; }
+  .kpi-sub { font-size: 11px; color: #cbd5e1; margin-top: 2px; }
+  .c-amber { color: #fbbf24; }
+  .c-red { color: #fb7185; }
+  .c-green { color: #34d399; }
+  .c-blue { color: #38bdf8; }
+  .c-violet { color: #c4b5fd; }
+
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tab-btn {
+    cursor: pointer;
+    background: var(--card);
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    padding: 10px 12px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+    text-align: left;
+    transition: all .15s;
+    font-family: inherit;
+    min-width: 0;
+  }
+  .tab-btn span { display: block; font-size: 11px; font-weight: 600; opacity: 0.8; margin-top: 2px; }
+  .tab-btn.active {
+    background: linear-gradient(135deg, #1b2f55 0%, #152543 100%);
+    border-color: var(--amber);
+    color: var(--txt);
+    box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
+  }
+
+  .panel { display: none; gap: 12px; }
+  .panel.active { display: grid; }
+  .panel.grid-3 { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.12fr) minmax(0, 0.93fr); }
+  .panel.grid-2 { grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); }
+  .panel.grid-2-wide { grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.68fr); }
+  .panel > *, .col-stack, .card, .mini-box { min-width: 0; }
+  .col-stack { display: flex; flex-direction: column; gap: 12px; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--bd);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card-hd {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid rgba(40, 59, 95, 0.7);
+    padding-bottom: 8px;
+  }
+  .card-hd h2 { margin: 0; font-size: 15px; line-height: 1.3; }
+  .pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--bd);
+    white-space: nowrap;
+  }
+  .pill-red { background: var(--red-soft); border-color: var(--red); color: #fda4af; }
+  .pill-green { background: var(--green-soft); border-color: var(--green); color: #6ee7b7; }
+  .pill-amber { background: var(--amber-soft); border-color: var(--amber); color: #fde68a; }
+  .pill-blue { background: var(--blue-soft); border-color: var(--blue); color: #7dd3fc; }
+  .pill-violet { background: var(--violet-soft); border-color: var(--violet); color: #ddd6fe; }
+
+  .alert-box {
+    background: var(--amber-soft);
+    border: 1px solid rgba(245, 158, 11, 0.55);
+    border-left: 4px solid var(--amber);
+    border-radius: 9px;
+    padding: 9px 12px;
+    font-size: 12.5px;
+    color: #fef3c7;
+  }
+  .alert-red {
+    background: var(--red-soft);
+    border: 1px solid rgba(244, 63, 94, 0.5);
+    border-left: 4px solid var(--red);
+    color: #ffe4e6;
+  }
+  .alert-green {
+    background: var(--green-soft);
+    border: 1px solid rgba(16, 185, 129, 0.5);
+    border-left: 4px solid var(--green);
+    color: #d1fae5;
+  }
+
+  .two-mini {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .mini-box {
+    background: #0d1629;
+    border: 1px solid var(--bd);
+    border-radius: 9px;
+    padding: 10px;
+  }
+  .mini-box h4 { margin: 0 0 4px; font-size: 12.5px; color: #e2e8f0; }
+  .mini-box p { margin: 0; font-size: 12px; color: var(--muted); }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.2px;
+  }
+  th, td {
+    padding: 7px 8px;
+    border-bottom: 1px solid rgba(40, 59, 95, 0.65);
+    text-align: left;
+    vertical-align: top;
+    word-break: break-word;
+  }
+  th {
+    background: #0c1528;
+    color: #cbd5e1;
+    font-weight: 700;
+    font-size: 11.6px;
+    position: sticky;
+    top: 0;
+  }
+  tr.clickable { cursor: pointer; transition: background .12s; }
+  tr.clickable:hover { background: rgba(56, 189, 248, 0.08); }
+  tr.clickable.selected { background: rgba(245, 158, 11, 0.14); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .slider-group {
+    background: #0c1528;
+    border: 1px solid var(--bd);
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .slider-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--amber);
+    cursor: pointer;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .calc-cell {
+    background: #0d1629;
+    border: 1px solid var(--bd);
+    border-radius: 9px;
+    padding: 9px;
+    min-width: 0;
+  }
+  .calc-cell .lbl { font-size: 11px; color: var(--muted); }
+  .calc-cell .val { font-size: 17px; font-weight: 800; margin-top: 2px; }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .chip {
+    cursor: pointer;
+    border: 1px solid var(--bd);
+    background: #0d1629;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-family: inherit;
+    transition: all .12s;
+  }
+  .chip.active {
+    background: var(--blue-soft);
+    border-color: var(--blue);
+    color: #e0f2fe;
+  }
+  .search-input {
+    width: 100%;
+    background: #0a1222;
+    border: 1px solid var(--bd);
+    border-radius: 9px;
+    padding: 8px 12px;
+    color: var(--txt);
+    font-size: 13px;
+    font-family: inherit;
+  }
+  .search-input:focus { outline: none; border-color: var(--blue); }
+  .table-scroll {
+    max-height: 540px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid var(--bd);
+    border-radius: 9px;
+  }
+  .detail-kv {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .light-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #0c1528;
+    border: 1px solid var(--bd);
+    border-radius: 9px;
+    padding: 9px 11px;
+  }
+  .light-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex: 0 0 12px;
+  }
+  .dot-red { background: var(--red); box-shadow: 0 0 8px var(--red); }
+  .dot-amber { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+  .dot-green { background: var(--green); box-shadow: 0 0 8px var(--green); }
+
+  .svg-wrap { width: 100%; overflow: hidden; }
+  .svg-wrap svg { width: 100%; height: auto; display: block; }
+  .footer-note {
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding: 10px 0 4px;
+    border-top: 1px solid rgba(40, 59, 95, 0.55);
+  }
+  .pick-btn {
+    cursor: pointer;
+    border: 1px solid var(--bd);
+    background: #0d1629;
+    color: var(--txt);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-family: inherit;
+  }
+  .pick-btn.active { background: var(--amber-soft); border-color: var(--amber); color: #fde68a; }
+
+  @media (max-width: 1100px) {
+    .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .panel.grid-3, .panel.grid-2, .panel.grid-2-wide { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tabs { grid-template-columns: minmax(0, 1fr); }
+    .two-mini, .calc-grid, .detail-kv { grid-template-columns: minmax(0, 1fr); }
+    .app-shell { padding: 10px 10px 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="topbar">
+    <div class="top-row">
+      <div class="brand">
+        <div class="eyebrow">
+          <span>2026-12-23 旗艦決策戰情室</span>
+          <span class="badge-tag">美台實盤紅隊對帳</span>
+          <span class="badge-tag">已去識別化</span>
+        </div>
+        <h1>費半 29 檔收黑與資金緊縮對決｜強勢股七檔紀律 × 牧德與 29 家法說</h1>
+        <p>美眾院對中晶片出口管制＋標普降評輝達 × 29 家法說證實銀行抽銀根與發債轉冷 × 七檔回測停損與 12/23–1 月中事件防線</p>
+      </div>
+      <div class="top-actions">
+        <span class="verdict-pill">12/23 總裁示：零追價・防守備戰</span>
+        <button class="btn btn-amber" id="toggleAudioBtn" type="button">🎧 收聽雙版 Podcast（精簡／深度）</button>
+        <a class="btn btn-primary" href="./brief.pdf" id="pdfLink" target="_blank" rel="noopener">📄 開啟三頁戰情 PDF</a>
+      </div>
+    </div>
+
+    <div class="audio-drawer" id="audioDrawer">
+      <div class="audio-top">
+        <div class="track-switch">
+          <button class="track-btn active" type="button" data-track="brief" id="btnBrief">⚡ 精簡精華版（11分22秒｜通勤抓重點）</button>
+          <button class="track-btn" type="button" data-track="deep" id="btnDeep">🎧 完整深度版（38分01秒｜七章節紅隊深挖）</button>
+        </div>
+        <a class="btn" id="dlTrack" href="./podcast-brief.mp3" download>⬇ 下載目前音檔</a>
+      </div>
+      <p class="audio-desc" id="audioDesc">精簡精華版：快速拆解費半 29 檔收黑與台股換血、29 家法說四大資金裂縫、七檔強勢股為何零追價與 12/23–1 月中三道防線。</p>
+      <audio id="warroomAudio" controls preload="none" src="./podcast-brief.mp3"></audio>
+    </div>
+
+    <div class="kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-lbl">費半 SOX（12/22 收盤）</div>
+        <div class="kpi-val c-red">9,662.64 (-4.57%)</div>
+        <div class="kpi-sub">1 漲 29 跌｜中位數 -4.55%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">台灣加權（12/22 收盤）</div>
+        <div class="kpi-val c-red">38,667 (-2.16%)</div>
+        <div class="kpi-sub">外資賣 158 億｜夜盤 -334</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">信用紅線 / 美 10Y 債</div>
+        <div class="kpi-val c-amber">365 bps / 5.01%</div>
+        <div class="kpi-sub">高於 350 紅線｜空單 10.5 萬口</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">強勢股七檔體檢</div>
+        <div class="kpi-val c-blue">0 / 7 檔五項全過</div>
+        <div class="kpi-sub">追高 15 次 9 次停損｜限 9.5%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">牧德 3563 紅隊基準</div>
+        <div class="kpi-val c-green">597 元｜PE 16.5x</div>
+        <div class="kpi-sub">2027 估 EPS 36.1｜等破 626</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" type="button" data-tab="p1">
+      01｜美台盤勢重挫與資金緊縮全局
+      <span>SOX 10 檔圖・台股換血・29 家法說利空</span>
+    </button>
+    <button class="tab-btn" type="button" data-tab="p2">
+      02｜牧德估值滑桿 ＆ 七檔紀律試算
+      <span>動態 PE 試算・停損寬度 ATR・回測證據</span>
+    </button>
+    <button class="tab-btn" type="button" data-tab="p3">
+      03｜跨市場 ＆ 法說互動篩選查核器
+      <span>34 檔高訊號標的・搜尋篩選・深度盯盤卡</span>
+    </button>
+    <button class="tab-btn" type="button" data-tab="p4">
+      04｜風控時間軸 ＆ [A]/[B]/[C] 證據表
+      <span>三燈閘門・CES／新國會・三處紅隊勘誤</span>
+    </button>
+  </nav>
+
+  <!-- PANEL 1 -->
+  <section class="panel grid-3 active" id="p1">
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>費半 SOX 關鍵 10 檔單日報酬（12/22）</h2>
+          <span class="pill pill-red">僅 MCHP 收紅</span>
+        </div>
+        <div class="svg-wrap" id="soxChart"></div>
+        <div class="alert-box">
+          <strong>導火線：</strong>美國眾院通過強化對中晶片出口管制法案（待簽署）＋標普降評輝達（AA→AA-）。輝達單日 -4.60%，四週更以 <strong>-13.16%</strong> 居費半 30 檔墊底；光通訊 COHR (-12.62%) 與設備 TER (-8.35%) 賣壓最重。
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>統計陷阱：為何 LSCC 跌卻四週跳到 +87%？</h2>
+          <span class="pill pill-amber">基期效應</span>
+        </div>
+        <table>
+          <thead>
+            <tr><th>比較口徑</th><th>起點 → 終點</th><th class="num">LSCC</th><th class="num">費半</th><th class="num">加權</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>前版四週</td><td>11/23 → 12/21</td><td class="num c-green">+68.29%</td><td class="num c-green">+5.61%</td><td class="num c-green">+7.36%</td></tr>
+            <tr><td><strong>固定起點</strong></td><td>11/23 → 12/22</td><td class="num c-green">+65.90%</td><td class="num c-green">+0.78%</td><td class="num c-green">+5.04%</td></tr>
+            <tr><td>新版四週</td><td>11/24 → 12/22</td><td class="num c-amber">+86.69%</td><td class="num c-green">+9.40%</td><td class="num c-red">-3.63%</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:0;font-size:12px;color:var(--muted);">11/24 當天 LSCC 重挫（112.95→100.37 美元），台股同日大漲 8.99%。滾動起點後移一天造成美股基期變矮、台股基期變高，判斷單日變化必須鎖定固定起點。</p>
+      </div>
+    </div>
+
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>29 家法說核心衝突：四大資金裂縫 vs 漲價缺貨</h2>
+          <span class="pill pill-violet">一手原話交叉</span>
+        </div>
+        <div class="two-mini">
+          <div class="mini-box" style="border-color:rgba(244,63,94,.45);">
+            <h4 class="c-red">▼ 銀行抽銀根（LCR 緊縮）</h4>
+            <p><strong>擎亞 8096：</strong>短借 48→172 億、存貨 146 億，直言「銀行資金非常緊」，沒額度恐難出貨。<br><strong>和益 1709：</strong>防銀行收回未動用額度。<br><strong>大綜 3147：</strong>負債比 80%、營業現金流出 15.6 億。</p>
+          </div>
+          <div class="mini-box" style="border-color:rgba(16,185,129,.45);">
+            <h4 class="c-green">▲ 晶圓與先進封裝漲價</h4>
+            <p><strong>台積電：</strong>先進製程明年估漲 5–10%。<br><strong>CoWoS：</strong>月產能明年底 22 萬片（+57%）。<br><strong>牧德 3563：</strong>抽檢改全檢，光模組在手訂單遠超 20 億元。</p>
+          </div>
+          <div class="mini-box" style="border-color:rgba(244,63,94,.45);">
+            <h4 class="c-red">▼ 籌資卡關（債市轉冷）</h4>
+            <p><strong>阜爾運通 6914：</strong>因發債市場欠佳暫緩可轉債。<br><strong>長園科：</strong>現增償還銀行借款。<br><strong>鑫創／地心引力：</strong>走私募或減資 45%。</p>
+          </div>
+          <div class="mini-box" style="border-color:rgba(16,185,129,.45);">
+            <h4 class="c-green">▲ 載板與被動零件缺口</h4>
+            <p><strong>ABF 載板：</strong>明年初估漲 15–20%，缺口 27%→40%。<br><strong>MLCC 電容：</strong>蜜望實證實 Q1 合約價確定調漲。<br><strong>滾珠螺桿：</strong>全球傳動 2 月漲價、交期 8–10 月。</p>
+          </div>
+          <div class="mini-box" style="border-color:rgba(244,63,94,.45);">
+            <h4 class="c-red">▼ 砍單與消費電子轉弱</h4>
+            <p><strong>科際精密 4568：</strong>中國車款帳期拉長，Q4 主動砍單。<br><strong>華宏 8240：</strong>記憶體漲價壓抑消費電子與光學。<br><strong>順發 6154：</strong>防漲價提前備貨存貨 +30%。</p>
+          </div>
+          <div class="mini-box" style="border-color:rgba(244,63,94,.45);">
+            <h4 class="c-red">▼ 出口管制與交期遞延</h4>
+            <p><strong>擎亞：</strong>東南亞轉進中國客戶拉貨延 1–2 個月。<br><strong>信驊 5274：</strong>Q1 財測 73–75 億點名 BIS，毛利 67–68%。<br><strong>牧德：</strong>交期 8 個月，4 月後新單多落 2028 年。</p>
+          </div>
+        </div>
+        <div class="alert-box alert-red">
+          <strong>紅隊判讀：</strong>家庭超額儲蓄明年破 11 兆 ≠ 企業容易借錢。券商 2027 展望估獲利 +29.3%、PE 15.9 倍係 <strong>10/30 大跌前口徑</strong>，未計 12/9 升息與出口管制。把展望當「買什麼」地圖，不當「現在買」理由。
+        </div>
+      </div>
+    </div>
+
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>台股 12/22 冰火大換血（57 檔樣本）</h2>
+          <span class="pill pill-blue">前 7 全紅</span>
+        </div>
+        <div class="svg-wrap" id="twChart"></div>
+        <p style="margin:0;font-size:12px;color:var(--muted);">四週排名前七名（力旺、系微、合勤控、啟碁、智易、新唐、中磊）全數收紅；反觀原 AI 硬體股欣興(-9.98%)、智邦(-9.78%)、台光電(-8.99%)、川湖(-6.50%)重挫，南電四週 -32.97% 墊底。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>資金面溫度計與跨市場防線</h2>
+          <span class="pill pill-red">4 盞轉空燈</span>
+        </div>
+        <table>
+          <thead><tr><th>指標</th><th class="num">現況</th><th>轉攻綠燈線</th></tr></thead>
+          <tbody>
+            <tr><td>美國高收益債 OAS</td><td class="num c-red">365 bps</td><td>連兩日 &lt; 350</td></tr>
+            <tr><td>美國 10 年債殖利率</td><td class="num c-red">5.01%</td><td>回落減壓</td></tr>
+            <tr><td>外資台指期淨空單</td><td class="num c-red">105,166 口</td><td>持續大幅回補</td></tr>
+            <tr><td>外資上市現貨單日</td><td class="num c-amber">-158.11 億</td><td>&lt; 150 億賣壓</td></tr>
+            <tr><td>加權波段 / 月線</td><td class="num c-red">38,667</td><td>站回 39,033 / 40,347</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PANEL 2 -->
+  <section class="panel grid-2" id="p2">
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>牧德（3563）2027 動態估值滑桿</h2>
+          <span class="pill pill-green">觀察名單第 1 名</span>
+        </div>
+        <p style="margin:0;font-size:12px;color:var(--muted);">現價基準：<strong>597 元</strong>（12/22 實收 -1.16%，非前日 604 元）｜採保守股數 <strong>6,396 萬股</strong>（另一口徑 6,250 萬股 EPS 高約 2.3%）。</p>
+        <div class="slider-group">
+          <div class="slider-top"><span>2027 年預估營收</span><span class="c-amber" id="mvRevLbl">70.0 億元</span></div>
+          <input type="range" id="mvRev" min="55" max="95" step="0.5" value="70">
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);"><span>保守 57.6 億</span><span>紅隊基準 70 億</span><span>公司目標 81.5–90.5 億</span></div>
+        </div>
+        <div class="slider-group">
+          <div class="slider-top"><span>2027 年預估淨利率</span><span class="c-amber" id="mvNpmLbl">33.0%</span></div>
+          <input type="range" id="mvNpm" min="28" max="42" step="0.5" value="33">
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);"><span>保守 30%</span><span>基準 33%</span><span>目標 40%</span></div>
+        </div>
+        <div class="slider-group">
+          <div class="slider-top"><span>目標合理本益比（PE）</span><span class="c-amber" id="mvPeLbl">18.0 倍</span></div>
+          <input type="range" id="mvPe" min="14" max="25" step="0.5" value="18">
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);"><span>防守 14x</span><span>合理 18x–21x</span><span>樂觀 25x</span></div>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-cell"><div class="lbl">試算 2027 EPS</div><div class="val c-blue" id="mvEps">36.12 元</div></div>
+          <div class="calc-cell"><div class="lbl">隱含 PE（597 計）</div><div class="val c-amber" id="mvImpliedPe">16.5 倍</div></div>
+          <div class="calc-cell"><div class="lbl">目標合理價</div><div class="val c-green" id="mvTarget">650 元</div></div>
+          <div class="calc-cell"><div class="lbl">潛在漲跌空間</div><div class="val" id="mvUpside">+8.9%</div></div>
+          <div class="calc-cell"><div class="lbl">對比 570 停損風險</div><div class="val c-red">-4.5%</div></div>
+          <div class="calc-cell"><div class="lbl">風險報酬比</div><div class="val c-violet" id="mvRr">2.0x</div></div>
+        </div>
+        <div class="chip-row">
+          <button class="pick-btn" type="button" data-mv-preset="57.6,30,18">保守 57.6 億</button>
+          <button class="pick-btn active" type="button" data-mv-preset="70,33,20">紅隊基準 70 億</button>
+          <button class="pick-btn" type="button" data-mv-preset="85,40,18">公司高標 85 億</button>
+        </div>
+        <div class="alert-box">
+          <strong>三大紅旗：</strong>① 毛利率連三降（60.58%→59.64%）；② 交期 8 個月、4 月後新單落 2028 年；③ 前兩次法說追開盤全套牢（809→668、760→730）。等帶量逾千張站穩 <strong>626 元</strong>（650 半年線有壓），上限總資金 <strong>1.0%</strong>。
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>2026 回測實證：追高 vs 等回檔 ＆ 停損寬度</h2>
+          <span class="pill pill-red">樣本 15 次</span>
+        </div>
+        <div class="svg-wrap" id="btChart"></div>
+        <p style="margin:0;font-size:12px;color:var(--muted);">11/16–12/22 共 182 個隔日樣本中，<strong>46%</strong> 隔天盤中低於前收逾 2.8%，因此窄停損（2.5%–2.9%）極易遭洗盤。回測限制：僅一年樣本且未計跳空與稅費，支持「不追」，但等回檔中位數仍為小賠 -2.5%。</p>
+      </div>
+    </div>
+
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>七檔強勢股進場價 ＆ 停損寬度 ATR 試算器</h2>
+          <span class="pill pill-amber">總配置上限 9.5%</span>
+        </div>
+        <div class="chip-row" id="momPicker"></div>
+        <div class="slider-group">
+          <div class="slider-top"><span>預計買進價（新台幣）</span><span class="c-blue" id="momEntryLbl">83.5 元</span></div>
+          <input type="range" id="momEntry" min="70" max="110" step="0.5" value="83.5">
+        </div>
+        <div class="slider-group">
+          <div class="slider-top"><span>停損寬度（%）｜建議試單約 4% / 正式 10%</span><span class="c-amber" id="momSlPctLbl">10.0%</span></div>
+          <input type="range" id="momSlPct" min="2.5" max="12" step="0.5" value="10">
+        </div>
+        <div class="calc-grid">
+          <div class="calc-cell"><div class="lbl">計算停損價</div><div class="val c-red" id="momSlPrice">75.2 元</div></div>
+          <div class="calc-cell"><div class="lbl">停損 ÷ 日波動 ATR</div><div class="val" id="momAtrRatio">1.79x</div></div>
+          <div class="calc-cell"><div class="lbl">最高可買價紅線</div><div class="val c-amber" id="momMaxBuy">93.0 元</div></div>
+          <div class="calc-cell"><div class="lbl">滿足一 / 賺賠比</div><div class="val c-green" id="momT1">98 (1.7x)</div></div>
+          <div class="calc-cell"><div class="lbl">滿足二 / 賺賠比</div><div class="val c-green" id="momT2">107 (2.8x)</div></div>
+          <div class="calc-cell"><div class="lbl">上限 / 現況動作</div><div class="val c-blue" style="font-size:14px;" id="momAction">上限 2.4%</div></div>
+        </div>
+        <div class="alert-box" id="momWarn"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>五項過關體檢總表（目前 0 / 7 全過）</h2>
+          <span class="pill pill-red">全部卡關</span>
+        </div>
+        <div class="table-scroll" style="max-height:290px;">
+          <table>
+            <thead><tr><th>個股</th><th>贏大盤</th><th>均線多</th><th>站季線</th><th>法雙買</th><th>未過熱</th><th class="num">分數</th></tr></thead>
+            <tbody>
+              <tr><td><strong>中磊 5388</strong></td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-red">✕ (+29%)</td><td class="num">4/5</td></tr>
+              <tr><td><strong>智易 3596</strong></td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-red">✕</td><td class="c-red">✕ (+31%)</td><td class="num">3/5</td></tr>
+              <tr><td><strong>新代 7750</strong></td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-red">✕</td><td class="c-red">✕ (+33%)</td><td class="num">3/5</td></tr>
+              <tr><td><strong>牧德 3563</strong></td><td class="c-green">○</td><td class="c-red">✕</td><td class="c-red">✕</td><td class="c-red">✕</td><td class="c-green">○ (+9%)</td><td class="num">2/5</td></tr>
+              <tr><td><strong>上銀 2049</strong></td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-red">✕ (+33%)</td><td class="num">4/5</td></tr>
+              <tr><td><strong>啟碁 6285</strong></td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-green">○</td><td class="c-red">✕ (+28%)</td><td class="num">4/5</td></tr>
+              <tr><td><strong>信驊 5274</strong></td><td class="c-green">○</td><td class="c-red">✕</td><td class="c-red">✕</td><td class="c-green">○</td><td class="c-green">○ (+6%)</td><td class="num">3/5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:0;font-size:11.5px;color:var(--muted);">三種情形一律不買：開盤跳空高開逾 3%、開盤 30 分鐘爆量拉回、漲停排隊。同族群（網通／機器人）同日若兩檔停損，全面暫停新買進。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PANEL 3 -->
+  <section class="panel grid-2-wide" id="p3">
+    <div class="card">
+      <div class="card-hd">
+        <h2>跨市場 ＆ 29 家法說互動篩選查核器（<span id="itemCount">34</span> 檔）</h2>
+        <span class="pill pill-blue">點擊任一列看詳情</span>
+      </div>
+      <div class="chip-row" id="catChips">
+        <button class="chip active" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="momentum">七檔強勢股</button>
+        <button class="chip" type="button" data-cat="watch">法說優先觀察(7)</button>
+        <button class="chip" type="button" data-cat="risk">資金緊縮／利空</button>
+        <button class="chip" type="button" data-cat="sox">美股 SOX 核心</button>
+        <button class="chip" type="button" data-cat="tw">台股換血對照</button>
+      </div>
+      <input type="text" class="search-input" id="searchBox" placeholder="搜尋代號、名稱或關鍵字（例如：5388、牧德、LCR、LSCC、可轉債、BIS）...">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>代號 / 名稱</th>
+              <th>分類</th>
+              <th class="num">收盤價</th>
+              <th class="num">單日 / 四週</th>
+              <th>核心判讀</th>
+            </tr>
+          </thead>
+          <tbody id="screenerBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card" id="detailCard">
+      <div class="card-hd">
+        <h2 id="dtTitle">請點選左側標的檢視深度卡片</h2>
+        <span class="pill pill-amber" id="dtTag">紅隊檔案</span>
+      </div>
+      <div class="detail-kv" id="dtKv"></div>
+      <div class="mini-box">
+        <h4>核心基本面／籌碼／法說原話重點</h4>
+        <p id="dtSummary"></p>
+      </div>
+      <div class="alert-box" id="dtAction"></div>
+      <div class="alert-box alert-red" id="dtStop"></div>
+      <div class="mini-box">
+        <h4>供應鏈／事件連動標記</h4>
+        <p id="dtLink"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PANEL 4 -->
+  <section class="panel grid-2" id="p4">
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>大盤總閘門（綠黃紅三燈雙向防線）</h2>
+          <span class="pill pill-red">目前：防守備戰</span>
+        </div>
+        <div class="light-row">
+          <div class="light-dot dot-red"></div>
+          <div><strong>紅燈（全面停止新買進）：</strong>加權收盤跌破 12/22 低點 <strong>38,549.58 點</strong>，或同族群單日兩檔停損、1 月 CB 再大面積暫緩。</div>
+        </div>
+        <div class="light-row">
+          <div class="light-dot dot-amber"></div>
+          <div><strong>黃燈（試單／第一批放行）：</strong>收盤站回 <strong>38,759.42 點</strong> 且外資單日賣超 &lt; 150 億；總資金部位嚴控在試單約 0.15% 起步。</div>
+        </div>
+        <div class="light-row">
+          <div class="light-dot dot-green"></div>
+          <div><strong>綠燈（第二批／波段轉攻）：</strong>站回月線 <strong>39,033 點</strong>（第二批），波段全面解封須 <strong>美國垃圾債利差連兩日 &lt; 350 bps</strong> 且轉空燈降至 1 盞以下（波段線 40,347）。</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>12/23 至 1 月中關鍵事件時間軸</h2>
+          <span class="pill pill-amber">按表操課</span>
+        </div>
+        <table>
+          <thead><tr><th>日期窗口</th><th>關鍵事件</th><th>進攻條件</th><th>防守／認錯</th></tr></thead>
+          <tbody>
+            <tr><td><strong>12/23（三）</strong></td><td>38,759 防線；21:30 美國核心 PCE（估 3.3–3.4%）</td><td>不新買；既有過熱部位（如上銀）409 上先收 1/3</td><td>收破 38,549.58 停買</td></tr>
+            <tr><td><strong>12/24–12/31</strong></td><td>垃圾債利差、外資空單、匯率（12/25 台股休市）</td><td>利差連兩日 &lt; 350 且站回月線才放第二批</td><td>沒等到就留現金跨年</td></tr>
+            <tr><td><strong>1/3（日）</strong></td><td>美第 120 屆國會就任，民主黨掌兩院(260/56席)</td><td>觀察政策實際範圍</td><td>防 AI 出口管制加嚴</td></tr>
+            <tr><td><strong>1/4–1/6</strong></td><td>CES 展（官方主軸代理／實體 AI，不含資安）</td><td>官宣合作+量產時程+創高才跟平台</td><td>不新買；<strong>1/5 先賣 1/3</strong>（去年會後4日5/7跌）</td></tr>
+            <tr><td><strong>1/10 前</strong></td><td>五檔核心股 12 月營收開獎</td><td>牧德≥4.5億、新代≥25億、上銀≥28億、中磊YoY≥20%</td><td>低於門檻取消第二批</td></tr>
+            <tr><td><strong>1 月中後</strong></td><td>投信年底作帳退潮、1 月 CB 統計</td><td>外資回流＋銀行額度穩定</td><td>外資投信連3賣減半</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="col-stack">
+      <div class="card">
+        <div class="card-hd">
+          <h2>五檔重點股公司面認錯線（先到先執行）</h2>
+          <span class="pill pill-red">絕不攤平</span>
+        </div>
+        <table>
+          <thead><tr><th>個股</th><th>12 月營收門檻</th><th>基本面認錯（發生全賣）</th></tr></thead>
+          <tbody>
+            <tr><td><strong>牧德 3563</strong></td><td>≥ 4.5 億元（低標 &gt; 4.05）</td><td>連兩月低於 4.5 億；毛利率跌破 58%</td></tr>
+            <tr><td><strong>新代 7750</strong></td><td>≥ 25 億元</td><td>Q4 EPS &lt; 24 元；毛利率低於 43%</td></tr>
+            <tr><td><strong>中磊 5388</strong></td><td>年增 ≥ 20%</td><td>營益率 &lt; 3%；2027 預估 EPS &lt; 7.4 元</td></tr>
+            <tr><td><strong>智易 3596</strong></td><td>年增 &gt; 0%</td><td>營益率 &lt; 6%；2027 預估下修逾一成</td></tr>
+            <tr><td><strong>上銀 2049</strong></td><td>≥ 28 億元</td><td>訂單能見度縮短；美系機器人單延後</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h2>證據分級 [A]/[B]/[C] ＆ 三處紅隊勘誤</h2>
+          <span class="pill pill-green">審計完成</span>
+        </div>
+        <table>
+          <thead><tr><th>等級</th><th>涵蓋資料與查核重點</th></tr></thead>
+          <tbody>
+            <tr><td><span class="pill pill-green">[A] 官方實盤</span></td><td>SOX 9,662.64 (-4.57%)、加權 38,667.49 (-2.16%)、外資上市賣超 158.11 億、台指期淨空單約 10.5 萬口、注意股（上銀、啟碁、新代）、公司營收公告。</td></tr>
+            <tr><td><span class="pill pill-blue">[B] 機構外媒</span></td><td>標普降評輝達 AA→AA-、美 10Y 債 5.01%、垃圾債 OAS 365 bps、Reuters 出口管制報導、29 家法說會整理稿、券商 2027 產業展望。</td></tr>
+            <tr><td><span class="pill pill-amber">[C] 未證實</span></td><td>黃仁勳傳台灣時間 1/6 清晨四點 CES 演講（官方名單尚未列入，須防期待落空）；牧德盲孔市占 95% 係公司自稱無第三方佐證。</td></tr>
+          </tbody>
+        </table>
+        <div class="alert-box alert-green">
+          <strong>紅隊三處勘誤紀錄：</strong><br>
+          ① <strong>牧德 12/22 收盤價：</strong>部分筆記寫 604 元，經查為 12/21 收盤；12/22 實收 <strong>597 元（-1.16%）</strong>。<br>
+          ② <strong>中磊今年最高價：</strong>部分初稿誤寫 93.2 元，實為 8/7 之 <strong>95.0 元</strong>。<br>
+          ③ <strong>券商台股 PE 15.9 倍：</strong>資料截點為 <strong>10/30 大跌前</strong>，未計後續升息與出口管制。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-note">
+    本互動戰情室係依公開交易所數據、法說會公開資訊與權威研究資料交叉整理，已全面移除機構識別資訊與私募部位口徑，僅供資訊參考，非投資買賣建議。離線單檔原生 HTML，無外部 CDN 相依。
+  </footer>
+</div>
+
+<script>
+(function() {
+  // ---- Dual-track Podcast Audio Switcher ----
+  const tracks = {
+    brief: {
+      primary: "./podcast-brief.mp3",
+      fallback: "./每日投資科技筆記_2026-12-23_費半重挫強勢股與29家法說紅隊對帳_精簡精華版.mp3",
+      desc: "精簡精華版：快速拆解費半 29 檔收黑與台股換血、29 家法說四大資金裂縫、七檔強勢股為何零追價與 12/23–1 月中三道防線。"
+    },
+    deep: {
+      primary: "./podcast-deep.mp3",
+      fallback: "./每日投資科技筆記_2026-12-23_費半重挫強勢股與29家法說紅隊對帳_完整深度版.mp3",
+      desc: "完整深度版（七章節）：美台大換血與 LSCC 基期陷阱 → 29 家法說銀行抽銀根體檢 → 漲價清單紅隊保留 → 牧德估值與紅旗 → 七檔逐檔點評 → 其餘六檔觀察股 → 12/23–1 月中實戰日曆。"
+    }
+  };
+  let curTrack = "brief";
+  let usedFallback = false;
+  const audioEl = document.getElementById("warroomAudio");
+  const audioDrawer = document.getElementById("audioDrawer");
+  const audioDesc = document.getElementById("audioDesc");
+  const dlTrack = document.getElementById("dlTrack");
+  document.getElementById("toggleAudioBtn").addEventListener("click", () => {
+    audioDrawer.classList.toggle("open");
+  });
+  function loadTrack(key, autoPlay) {
+    curTrack = key;
+    usedFallback = false;
+    document.querySelectorAll(".track-btn").forEach(b => b.classList.toggle("active", b.dataset.track === key));
+    audioDesc.textContent = tracks[key].desc;
+    audioEl.src = tracks[key].primary;
+    dlTrack.href = tracks[key].primary;
+    audioEl.load();
+    if (autoPlay) audioEl.play().catch(() => {});
+  }
+  audioEl.addEventListener("error", () => {
+    if (!usedFallback) {
+      usedFallback = true;
+      audioEl.src = tracks[curTrack].fallback;
+      dlTrack.href = tracks[curTrack].fallback;
+      audioEl.load();
+    }
+  });
+  document.getElementById("btnBrief").addEventListener("click", () => loadTrack("brief", true));
+  document.getElementById("btnDeep").addEventListener("click", () => loadTrack("deep", true));
+
+  // ---- Tabs ----
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById(btn.dataset.tab).classList.add("active");
+    });
+  });
+
+  // ---- SVG Bar Charts ----
+  function renderDivergingChart(containerId, items, maxAbs) {
+    const rowH = 26, padL = 88, padR = 54, w = 440, h = items.length * rowH + 14;
+    const midX = padL + (w - padL - padR) / 2;
+    const scale = (w - padL - padR) / 2 / maxAbs;
+    let svg = `<svg viewBox="0 0 ${w} ${h}" role="img">`;
+    svg += `<line x1="${midX}" y1="4" x2="${midX}" y2="${h-4}" stroke="#475569" stroke-width="1" stroke-dasharray="3,2"/>`;
+    items.forEach((it, i) => {
+      const y = 8 + i * rowH;
+      const bw = Math.min(Math.abs(it.v), maxAbs) * scale;
+      const x = it.v >= 0 ? midX : midX - bw;
+      const col = it.hi ? "#f59e0b" : (it.v >= 0 ? "#10b981" : "#f43f5e");
+      const valTxt = (it.v > 0 ? "+" : "") + it.v.toFixed(2) + "%";
+      const valX = it.v >= 0 ? midX + bw + 5 : midX - bw - 5;
+      const anchor = it.v >= 0 ? "start" : "end";
+      svg += `<text x="${padL-8}" y="${y+13}" fill="#e2e8f0" font-size="11.5" font-weight="700" text-anchor="end">${it.n}</text>`;
+      svg += `<rect x="${x.toFixed(1)}" y="${y+2}" width="${Math.max(bw, 2).toFixed(1)}" height="16" rx="3" fill="${col}" opacity="0.9"/>`;
+      svg += `<text x="${valX.toFixed(1)}" y="${y+14}" fill="${it.v>=0?'#6ee7b7':'#fda4af'}" font-size="10.5" font-weight="700" text-anchor="${anchor}">${valTxt}</text>`;
+    });
+    svg += `</svg>`;
+    document.getElementById(containerId).innerHTML = svg;
+  }
+
+  renderDivergingChart("soxChart", [
+    {n:"MCHP", v:1.86}, {n:"LSCC", v:-1.42}, {n:"AVGO", v:-2.71}, {n:"TSM", v:-3.06},
+    {n:"SOX", v:-4.57, hi:true}, {n:"NVDA", v:-4.60}, {n:"CRDO", v:-7.46},
+    {n:"MRVL", v:-7.64}, {n:"TER", v:-8.35}, {n:"COHR", v:-12.62}
+  ], 14);
+
+  renderDivergingChart("twChart", [
+    {n:"中磊 5388", v:9.91}, {n:"智易 3596", v:9.86}, {n:"合勤控", v:9.84},
+    {n:"新唐 4919", v:9.78}, {n:"力旺 3529", v:5.50}, {n:"加權指數", v:-2.16, hi:true},
+    {n:"川湖 2059", v:-6.50}, {n:"雙鴻 3324", v:-7.88}, {n:"台光電", v:-8.99},
+    {n:"智邦 2345", v:-9.78}, {n:"欣興 3037", v:-9.98}
+  ], 11.5);
+
+  // Backtest SVG
+  (function renderBt() {
+    const data = [
+      {lbl:"追高(10%損)", pct:60, sub:"9/15 次停損", col:"#f43f5e"},
+      {lbl:"等回檔(10%損)", pct:38, sub:"5/13 次停損", col:"#10b981"},
+      {lbl:"跌5%窄損(2.8%)", pct:67, sub:"6/9 次洗出", col:"#fb7185"},
+      {lbl:"跌5%寬損(10%)", pct:11, sub:"1/9 次停損", col:"#38bdf8"}
+    ];
+    const w = 460, h = 152, barH = 22, padL = 112, padR = 92;
+    const scale = (w - padL - padR) / 100;
+    let s = `<svg viewBox="0 0 ${w} ${h}">`;
+    data.forEach((d, i) => {
+      const y = 12 + i * 34;
+      s += `<text x="${padL-8}" y="${y+15}" fill="#cbd5e1" font-size="11.5" font-weight="700" text-anchor="end">${d.lbl}</text>`;
+      s += `<rect x="${padL}" y="${y}" width="${w-padL-padR}" height="${barH}" rx="4" fill="#0d1629" stroke="#283b5f"/>`;
+      s += `<rect x="${padL}" y="${y}" width="${(d.pct*scale).toFixed(1)}" height="${barH}" rx="4" fill="${d.col}"/>`;
+      s += `<text x="${padL+d.pct*scale+6}" y="${y+15}" fill="#e2e8f0" font-size="11" font-weight="700">${d.pct}% (${d.sub})</text>`;
+    });
+    s += `</svg>`;
+    document.getElementById("btChart").innerHTML = s;
+  })();
+
+  // ---- Machvision 3563 Valuation Slider ----
+  const mvRev = document.getElementById("mvRev");
+  const mvNpm = document.getElementById("mvNpm");
+  const mvPe = document.getElementById("mvPe");
+  function updateMv() {
+    const rev = parseFloat(mvRev.value);
+    const npm = parseFloat(mvNpm.value);
+    const pe = parseFloat(mvPe.value);
+    const eps = (rev * (npm / 100)) / 0.6396; // 6,396萬股 = 0.6396 億股
+    const impliedPe = 597 / eps;
+    const target = eps * pe;
+    const upside = ((target - 597) / 597) * 100;
+    const rr = upside / 4.52; // 597->570 = -4.52%
+    document.getElementById("mvRevLbl").textContent = rev.toFixed(1) + " 億元";
+    document.getElementById("mvNpmLbl").textContent = npm.toFixed(1) + "%";
+    document.getElementById("mvPeLbl").textContent = pe.toFixed(1) + " 倍";
+    document.getElementById("mvEps").textContent = eps.toFixed(2) + " 元";
+    document.getElementById("mvImpliedPe").textContent = impliedPe.toFixed(1) + " 倍";
+    document.getElementById("mvTarget").textContent = Math.round(target) + " 元";
+    const upEl = document.getElementById("mvUpside");
+    upEl.textContent = (upside >= 0 ? "+" : "") + upside.toFixed(1) + "%";
+    upEl.className = "val " + (upside >= 0 ? "c-green" : "c-red");
+    document.getElementById("mvRr").textContent = rr > 0 ? rr.toFixed(2) + "x" : "負值";
+  }
+  [mvRev, mvNpm, mvPe].forEach(el => el.addEventListener("input", updateMv));
+  document.querySelectorAll("[data-mv-preset]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-mv-preset]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const [r, n, p] = btn.dataset.mvPreset.split(",").map(Number);
+      mvRev.value = r; mvNpm.value = n; mvPe.value = p;
+      updateMv();
+    });
+  });
+  updateMv();
+
+  // ---- 7 Momentum Stocks Calculator ----
+  const momData = [
+    {id:"5388", name:"中磊", close:93.2, entry:83.5, min:74, max:100, step:0.5, t1:98, t2:107, atr:3.93, cap:"2.4%（試單0.15%）", note:"外資5日買超13,638張，留意95元今年高點前壓；試單90–91停損87.4。"},
+    {id:"3596", name:"智易", close:189.5, entry:161, min:145, max:200, step:1, t1:185, t2:199, atr:4.04, cap:"2.2%（試單0.15%）", note:"投信主導買超但融資3日+55%，已過第一滿足點185元；試單177–180停損172。"},
+    {id:"7750", name:"新代", close:1790, entry:1610, min:1450, max:1900, step:10, t1:1854, t2:2077, atr:8.53, cap:"2.9%（含既有）", note:"基本面最紮實(PE 16.4x)，但外資連8賣+注意股；留意1,835缺口上緣壓力。"},
+    {id:"3563", name:"牧德", close:597, entry:633, min:540, max:680, step:1, t1:700, t2:765, atr:6.71, cap:"1.0%（新標的）", note:"唯一未過熱(乖離9.1%)，三次未過626；需帶量破1,000張確認，650半年線有壓。"},
+    {id:"2049", name:"上銀", close:411, entry:350, min:310, max:430, step:1, t1:409, t2:426, atr:6.81, cap:"1.0%（先收成）", note:"5日飆50%乖離33.2%、連兩天注意股；既有409上先收1/3，新單等345–355。"},
+    {id:"6285", name:"啟碁", close:279.5, entry:230, min:205, max:305, step:1, t1:275, t2:301, atr:7.22, cap:"候補（不占額度）", note:"爆7.6萬張留21.5元上影線；已逾各家最高目標價275元，等225–235再看。"},
+    {id:"5274", name:"信驊", close:11800, entry:13050, min:11500, max:15000, step:50, t1:14700, t2:17300, atr:8.84, cap:"候補（1/10後）", note:"離高點-44%在季線下，受費半與BIS出口管制影響；跌破10,420移除名單。"}
+  ];
+  let curMom = momData[0];
+  const momPicker = document.getElementById("momPicker");
+  const momEntry = document.getElementById("momEntry");
+  const momSlPct = document.getElementById("momSlPct");
+  momData.forEach((m, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "pick-btn" + (i === 0 ? " active" : "");
+    b.textContent = m.name + " " + m.id;
+    b.addEventListener("click", () => {
+      document.querySelectorAll("#momPicker .pick-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      curMom = m;
+      momEntry.min = m.min; momEntry.max = m.max; momEntry.step = m.step; momEntry.value = m.entry;
+      updateMom();
+    });
+    momPicker.appendChild(b);
+  });
+  function updateMom() {
+    const e = parseFloat(momEntry.value);
+    const slPct = parseFloat(momSlPct.value);
+    const slP = e * (1 - slPct / 100);
+    const maxBuy = curMom.t2 / 1.15;
+    const atrRatio = slPct / curMom.atr;
+    const r1 = ((curMom.t1 - e) / e * 100) / slPct;
+    const r2 = ((curMom.t2 - e) / e * 100) / slPct;
+    document.getElementById("momEntryLbl").textContent = e + " 元（昨收 " + curMom.close + "）";
+    document.getElementById("momSlPctLbl").textContent = slPct.toFixed(1) + "%";
+    document.getElementById("momSlPrice").textContent = (e >= 500 ? Math.round(slP) : slP.toFixed(1)) + " 元";
+    const ar = document.getElementById("momAtrRatio");
+    ar.textContent = atrRatio.toFixed(2) + "x";
+    ar.className = "val " + (atrRatio < 1 ? "c-red" : "c-green");
+    document.getElementById("momMaxBuy").textContent = (e >= 500 ? Math.round(maxBuy) : maxBuy.toFixed(1)) + " 元";
+    document.getElementById("momT1").textContent = `${curMom.t1} (${r1.toFixed(1)}x)`;
+    document.getElementById("momT2").textContent = `${curMom.t2} (${r2.toFixed(1)}x)`;
+    document.getElementById("momAction").textContent = curMom.cap;
+    const warn = document.getElementById("momWarn");
+    let msgs = [curMom.note];
+    if (atrRatio < 1) msgs.push(`⚠️ 停損 ${slPct.toFixed(1)}% 小於單日平均震幅 ATR (${curMom.atr}%)，極易被正常晃動洗出！`);
+    if (e > maxBuy) msgs.push(`⛔ 高於最高可買價 ${maxBuy.toFixed(1)} 元（賺賠比不足），不買！`);
+    warn.innerHTML = msgs.join("<br>");
+    warn.className = "alert-box" + ((atrRatio < 1 || e > maxBuy) ? " alert-red" : "");
+  }
+  momEntry.addEventListener("input", updateMom);
+  momSlPct.addEventListener("input", updateMom);
+  updateMom();
+
+  // ---- Interactive 34-Item Screener ----
+  const items = [
+    // 7 Momentum
+    {code:"5388", name:"中磊", cat:"momentum", catLbl:"七檔強勢股", price:"93.2", d1:"+9.91%", w4:"+30.53%", badge:"4/5 過・等拉回", summary:"2027 PE 10.4 倍七檔最便宜；1–11 月營收 +55%、外資 5 日買 13,638 張、融資 3 日 +38%。毛利 16.4%→12.9%、存貨 287 億高於市值。", action:"試單 90–91（約 0.15%），正式 82–85（上限 2.4%），滿足 98 / 107。", stop:"試單損 87.4；正式損 75.2；外資連 2 天轉賣取消進場；12 月營收須 YoY ≥ 20%。", link:"後量子密碼題材（無公告實單）；網通同族群與智易連動。"},
+    {code:"3596", name:"智易", cat:"momentum", catLbl:"七檔強勢股", price:"189.5", d1:"+9.86%", w4:"+36.82%", badge:"3/5 過・防作帳", summary:"營益率 6.9% 較穩、2027 估 EPS 14.24（PE 13.3x）；投信 10 日買 4,795 張最擁擠、融資 3 日 +55%。存貨 394 億高於市值。", action:"試單 177–180，正式 157–165（上限 2.2%），滿足 185 / 199（已過一）。", stop:"試單損 172；正式損 144.9；12 月營收須年增為正、營益率不可低於 6%。", link:"CES 題材純度中低；主要風險為 1 月投信作帳退潮。"},
+    {code:"7750", name:"新代", cat:"momentum", catLbl:"七檔強勢股", price:"1,790", d1:"+9.82%", w4:"強勢突破", badge:"3/5 過・注意股", summary:"毛利 44%、營益率 27%、2027 估 EPS 109（PE 16.4x）最紮實。外資連 8 賣、12/23 首列注意股，面臨 1,720–1,835 缺口壓。", action:"既有續抱；加碼等 1,580–1,640（上限 2.9%），滿足 1,854 / 2,077。", stop:"減半 1,545、正式損 1,449；12 月營收 ≥ 25 億，Q4 EPS 不可低於 24 元。", link:"CES 實體 AI 高度相關（控制器）；與上銀同屬機器人族群。"},
+    {code:"3563", name:"牧德", cat:"momentum", catLbl:"七檔強勢股 / 觀察#1", price:"597", d1:"-1.16%", w4:"未過熱", badge:"2/5 過・觀察#1", summary:"唯一未過熱（乖離 9.1%）。抽檢改全檢、光模組在手訂單遠超 20 億、2027 紅隊基準 EPS 36.1 元（PE 16.5x）。毛利連三降至 59.64%。", action:"帶量破 1,000 張站穩 626 才進（≤640，上限 1.0%），次選 550–575。", stop:"減半 577、損 570；開高走低收破 600 暫停。12 月營收低標 > 4.05 億。", link:"日月光為大股東兼核心客戶（AMD 產線認證）；交期 8 個月。"},
+    {code:"2049", name:"上銀", cat:"momentum", catLbl:"七檔強勢股", price:"411", d1:"+7.45%", w4:"飆升 50%", badge:"4/5 過・極過熱", summary:"11 月營收 29.02 億創高、機器人占 12%。但 PE 32.2 倍遠高於同業 15x，乖離 33.2% 創高，連兩天列注意股。", action:"既有部位 409 上先收 1/3（跌破 372 同減）；新單等 345–355。", stop:"餘位守成本防線；新單損 315；12 月營收 ≥ 28 億；426 為今年高點。", link:"全球傳動證實螺桿 2 月漲價、交期 8–10 個月；CES 實體 AI 核心。"},
+    {code:"6285", name:"啟碁", cat:"momentum", catLbl:"七檔強勢股", price:"279.5", d1:"+0.90%", w4:"+43.70%", badge:"候補・爆量上影", summary:"11 月營收 164.51 億年增 98%，但爆 7.6 萬張留 21.5 元長上影線，連兩天注意股；已逾各家最高目標價 275 元。", action:"不追不買，列候補；等 225–235 突破回測再評估。", stop:"減半 215、損 207；投信買超擁擠防停買急跌。", link:"低軌衛星、800G 交換器與車用題材。"},
+    {code:"5274", name:"信驊", cat:"momentum", catLbl:"七檔強勢股", price:"11,800", d1:"-0.72%", w4:"+29.10%", badge:"候補・季線下", summary:"11 月營收連 13 月創高，但離今年高點跌 44%。Q1 財測 73–75 億罕見點名 BIS 出口管制，毛利率降至 67–68%。", action:"1/10 前不買；站穩 12,900 再談（上限 1 檔級距，13,200 不追）。", stop:"減半 12,270、損 11,745；收破 10,420（12/15 低點）移除名單。", link:"AMI 韌體支援，但 AST1080 與 LSCC 部分 FPGA 應用競爭。"},
+
+    // 6 more watch list from 29 calls
+    {code:"4755", name:"三福化", cat:"watch", catLbl:"法說優先觀察 #2", price:"—", d1:"法說", w4:"利多", badge:"現金充沛", summary:"先進封裝化學品明年估從 8 億跳至 15–18 億，回收顯影液 8→14 億，客戶預估至 2030 年；前三季 EPS 4.96 元。", action:"列入第一批備戰名單，待大盤轉空燈 ≤ 1 盞且驗證過關。", stop:"上半年台積電／聯電顯影液驗證再延，或半導體年增不到 50%。", link:"CoWoS 擴產（明年底 22 萬片）直接受惠。"},
+    {code:"6667", name:"信紘科", cat:"watch", catLbl:"法說優先觀察 #3", price:"—", d1:"法說", w4:"利多", badge:"訂單 >300 億", summary:"在手訂單逾 300 億（約 3.7 年營收能見度）；前三季 EPS 15.94 元，配息率達 85–90%，攻守兼備。", action:"待信用利差回落 350 下分批檢視。", stop:"在手訂單跌破 250 億，或月營收連兩個月年減。", link:"半導體廠務擴建長約指標。"},
+    {code:"6175", name:"立敦", cat:"watch", catLbl:"法說優先觀察 #4", price:"45.0", d1:"12/21", w4:"利多", badge:"PE 約 14x", summary:"前三季營收 +26%、EPS 2.45 元，明年 Q1 訂單已確認；馬來西亞廠 2028 開出，但中國占比 57%。", action:"待市場資金面轉好再評估。", stop:"Q1 營收不如 Q4，或出現客戶砍單。", link:"被動元件鋁箔供應鏈，連動 MLCC 漲價循環。"},
+    {code:"6914", name:"阜爾運通", cat:"watch", catLbl:"法說優先觀察 #5", price:"—", d1:"防守", w4:"利多", badge:"低 AI 相關", summary:"明年營收目標 70 億（高鐵案年逾 6 億且第二年可調 3%）；因債市冷暫緩 CB 改用自有現金，配息總額估高於今年。", action:"防禦型配置候選，對沖 AI 景氣波動。", stop:"高鐵案接手後首季毛利率跌破 20%。", link:"同時具「發債市場轉冷」之總經訊號意義。"},
+    {code:"2753", name:"八方雲集", cat:"watch", catLbl:"法說優先觀察 #6", price:"—", d1:"防守", w4:"利多", badge:"高配息防禦", summary:"前三季 EPS 10.00 元、配息率約 74%，11 月營收創高，美國德州新店型跑通，梁社漢部分品項調價 5%。", action:"民生防禦型備選；避開高利率資本支出股。", stop:"台灣同店營收成長由正轉負。", link:"內需現金流防禦代表。"},
+    {code:"6620", name:"漢達", cat:"watch", catLbl:"法說優先觀察 #7", price:"—", d1:"事件", w4:"高風險", badge:"藥證核准", summary:"抗癌藥獲美國藥證最終核准，明年在美自售；惟原廠 11/4 再提專利訴訟。", action:"事件型極小部位追蹤。", stop:"原廠訴訟取得禁止販售令立即出場。", link:"獨立生技催化，與半導體無關。"},
+
+    // Liquidity / Risk alerts from 29 calls
+    {code:"8096", name:"擎亞", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"LCR", w4:"利空警訊", badge:"資金溫度計", summary:"短借 48→172 億、存貨 146 億，伺服器記憶體占 85%。坦言銀行受 LCR 規範資金非常緊，出口管制致拉貨遞延 1–2 月，明年毛利估降至 3.5–4.0%。", action:"不介入；列台灣企業端資金溫度計每月追蹤。", stop:"1 月若存貨未降或額度卡關，全市場延後進場。", link:"記憶體漲價趨勢趨緩之第一批佐證。"},
+    {code:"3147", name:"大綜", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"負債比", w4:"利空警訊", badge:"現金流 -15.6億", summary:"營收雖 +123%，但負債比由 54% 升至 80%、前三季營業現金流出 15.6 億、存貨單季 +230%，靠借貸與發債撐住。", action:"高槓桿備貨型，列資金溫度計暫時迴避。", stop:"若發債再遇阻恐引發籌資壓力。", link:"券商主持人同證可轉債市場保守。"},
+    {code:"1709", name:"和益", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"額度", w4:"利空", badge:"客戶觀望", summary:"提醒 AI 吸走銀行資金，部分銀行可能收回未動用額度；油價走低致客戶觀望減少拉貨，明年營運轉弱。", action:"迴避去庫存傳產。", stop:"持續觀察石化戰爭紅利退潮。", link:"反映傳產同受銀行額度擠壓。"},
+    {code:"4568", name:"科際精密", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"砍單", w4:"中性偏空", badge:"主動砍單", summary:"中國車市帳款越拖越長，Q4 主動砍掉一個車型訂單；銅價壓縮毛利，前三季淨利 -36%。", action:"迴避；液冷泵 2027 Q2 量產仍待驗證。", stop:"應收帳款天數持續拉長。", link:"實證中國客戶收款轉惡。"},
+    {code:"8240", name:"華宏", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"縮單", w4:"利空", badge:"漲價受害", summary:"營收 -10%、營業淨利 -59.5%，點名記憶體漲價缺貨壓抑消費電子與光學需求。", action:"迴避漲價受害買方。", stop:"終端庫存調整未結束。", link:"連動蜜望實(8043)看淡筆電。"},
+    {code:"8038", name:"長園科", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"現增", w4:"中性偏空", badge:"稀釋股本", summary:"規劃現金增資償還銀行借款與充實營運資金；雖有 AI 高壓備援題材，仍屬向股東募資還債。", action:"觀望籌資稀釋壓力。", stop:"現增定價與完成度。", link:"債市轉冷下的替代融資。"},
+    {code:"1312", name:"國喬", cat:"risk", catLbl:"資金緊縮警訊", price:"—", d1:"虧損", w4:"利空", badge:"供過於求", summary:"前三季淨損 35.42 億（EPS -2.82），雖增資降負債比至 43.2%，惟供過於求恐持續 2–3 年。", action:"迴避。", stop:"無轉盈訊號。", link:"石化產業結構性逆風。"},
+    {code:"8043", name:"蜜望實", cat:"risk", catLbl:"產業漲價訊號", price:"—", d1:"MLCC", w4:"雙面訊號", badge:"電容漲價", summary:"前 11 月營收 +41.9%，證實美日韓原廠 Q1 電容合約價確定調漲、AI 排擠一般型；但同時看淡筆電需求。", action:"作產業景氣參考（賣方強、消費端弱）。", stop:"注意原廠控量後通路庫存變化。", link:"印證國巨與被動元件漲價循環。"},
+    {code:"4540", name:"全球傳動", cat:"risk", catLbl:"產業漲價訊號", price:"—", d1:"螺桿", w4:"漲價驗證", badge:"2月漲價", summary:"研磨滾珠螺桿交期 8–10 個月，歐系已漲、明年 2 月漲價；惟中國營收占比達 81%。", action:"驗證上銀機器人／自動化零件缺貨邏輯。", stop:"中國工具機復甦不如預期。", link:"直接支撐上銀 2049 產業基本面。"},
+
+    // US SOX core
+    {code:"MCHP", name:"微芯科技", cat:"sox", catLbl:"美股 SOX", price:"$66.14", d1:"+1.86%", w4:"+17.35%", badge:"3/3 唯一收紅", summary:"費半 30 檔唯一收紅，盤中 +0.89% 尾盤拉升至 +1.86%，MCU 與類比需求展現防禦力。", action:"美股半導體相對強弱風向球。", stop:"觀察能否維持站穩相對費半高點。", link:"成熟製程與車工控指標。"},
+    {code:"LSCC", name:"萊迪思半導體", cat:"sox", catLbl:"美股 SOX", price:"$187.38", d1:"-1.42%", w4:"+86.69%", badge:"3/3 領先#1", summary:"Q3 營收 2.91 億美元年增 118%，FPGA 成長約 90%。注意 11/23→11/24 基期效應（固定起點實為 +65.9%）。", action:"尾盤抗跌買盤承接（盤中 -2.62% 收 -1.42%）。", link:"直接製造台積電/聯電/日月光/京元電；AMI 與信驊/新唐/系微具競合。"},
+    {code:"AVGO", name:"博通", cat:"sox", catLbl:"美股 SOX", price:"$388.94", d1:"-2.71%", w4:"+29.18%", badge:"3/3 領先#3", summary:"客製晶片 ASIC 龍頭，三期間全勝費半且當日跌幅小於指數。", action:"ASIC 主線核心指標，優於 Marvell (-7.64%)。", stop:"觀察雲端大廠 2027 資本支出。", link:"台廠世芯-KY (+19.2%) 強於創意 (12/10來 +1.98%)。"},
+    {code:"TSM", name:"台積電 ADR", cat:"sox", catLbl:"美股 SOX", price:"$347.09", d1:"-3.06%", w4:"-0.60%", badge:"1/3 短線修復", summary:"跌幅小於費半且尾盤略收斂，台股現貨 2330 收 2,145 元(-2.28%)。", action:"需觀察相對費半比值能否持續抬高。", stop:"受出口管制情緒影響。", link:"先進製程明年估漲 5–10%、CoWoS 22 萬片。"},
+    {code:"NVDA", name:"輝達", cat:"sox", catLbl:"美股 SOX", price:"$134.93", d1:"-4.60%", w4:"-13.16%", badge:"四週墊底 #30", summary:"受眾院出口管制法案與標普降評（AA→AA-）雙殺；近一週雖漲 13.18%，四週仍墊底。", action:"觀察 1/6 CES 官方演講名單是否更新（目前未列）。", stop:"1/3 新國會就任前後政策壓力。", link:"台股伺服器分歧：緯穎/廣達 3/3 勝，緯創 0/3 落後。"},
+    {code:"COHR", name:"Coherent", cat:"sox", catLbl:"美股 SOX", price:"$248.63", d1:"-12.62%", w4:"+26.70%", badge:"領漲轉急殺", summary:"四週仍排第 5 名，但單日暴跌 12.62%、近一週轉負，光與銅互連（CRDO -7.46%）同步承壓。", action:"警惕只看月漲幅選股的風險。", stop:"觀察止跌量縮。", link:"對照台廠智邦、聯亞、波若威實際接單，勿盲殺。"},
+    {code:"TER", name:"泰瑞達", cat:"sox", catLbl:"美股 SOX", price:"$223.92", d1:"-8.35%", w4:"+5.02%", badge:"0/3 設備承壓", summary:"測試設備重挫；科磊、ASML、應材、科林研發四週亦全輸費半。", action:"觀察 2027 資本支出驗收節奏。", stop:"0/3 全期落後。", link:"台廠旺矽、精測、鴻勁需驗探針卡與分選機實單。"},
+
+    // TW rotation contrasts
+    {code:"3529", name:"力旺", cat:"tw", catLbl:"台股強勢領先", price:"4,025", d1:"+5.50%", w4:"+98.77%", badge:"3/3 台股 #1", summary:"四週幾乎翻倍，受惠後量子密碼學（PQC）硬體資安導入趨勢。", action:"與系微成長驅動不同，需獨立追蹤授權金與權利金。", stop:"未確認 LSCC 直接採購授權。", link:"台股資安領頭羊。"},
+    {code:"6231", name:"系微", cat:"tw", catLbl:"台股強勢領先", price:"269.5", d1:"+3.45%", w4:"+63.33%", badge:"3/3 台股 #2", summary:"伺服器韌體導入題材，自 12/10 漲 45.68%。", action:"須留意 AMI 整合銷售壓力與獨立第二來源之淨效應。", stop:"尚無法確認淨轉單。", link:"與 LSCC 併購 AMI 直接相關。"},
+    {code:"2383", name:"台光電", cat:"tw", catLbl:"台股換血觀察", price:"3,390", d1:"-8.99%", w4:"-0.15%", badge:"1/3 需止穩", summary:"原 AI 主流遭重殺，但券商估明年 EPS 268.89 元(+102%)、CCL 產能滿載。", action:"先看能否守住 12/22 低點並止跌量縮，再驗 12/21 收盤。", stop:"與智邦同列下一交易日關鍵指標。", link:"基本面長多與短線棄守劇烈對撞。"},
+    {code:"2345", name:"智邦", cat:"tw", catLbl:"台股換血觀察", price:"1,660", d1:"-9.78%", w4:"+11.78%", badge:"1/3 關鍵防線", summary:"單日近跌停重挫，呼應美股高速互連 COHR/CRDO 急殺。", action:"下一交易日優先觀察是否再破 12/22 低點。", stop:"若與台光電、測試股同步破低代表賣壓擴散。", link:"高速交換器龍頭風向球。"},
+    {code:"8046", name:"南電", cat:"tw", catLbl:"台股棄守墊底", price:"494", d1:"-4.82%", w4:"-32.97%", badge:"0/3 台股 #57", summary:"57 檔樣本四週墊底，但券商展望估 ABF 載板明年初漲 15–20%、缺口 27%→40%。", action:"反轉訊號出現前勿接刀；與欣興(-9.98%)、景碩同步追蹤。", stop:"短線仍壓在空頭結構。", link:"券商估 2027 EPS 56.78 元(+213.5%)，長短反差極大。"}
+  ];
+
+  let curCat = "all";
+  let curSelCode = items[0].code;
+  const tbody = document.getElementById("screenerBody");
+  const searchBox = document.getElementById("searchBox");
+
+  function showDetail(it) {
+    curSelCode = it.code;
+    document.getElementById("dtTitle").textContent = `${it.code} ${it.name}`;
+    document.getElementById("dtTag").textContent = it.badge;
+    document.getElementById("dtKv").innerHTML = `
+      <div class="calc-cell"><div class="lbl">分類</div><div class="val" style="font-size:13.5px;">${it.catLbl}</div></div>
+      <div class="calc-cell"><div class="lbl">參考收盤</div><div class="val c-blue" style="font-size:15px;">${it.price}</div></div>
+      <div class="calc-cell"><div class="lbl">單日變化</div><div class="val ${it.d1.startsWith('+')?'c-green':(it.d1.startsWith('-')?'c-red':'c-amber')}" style="font-size:15px;">${it.d1}</div></div>
+      <div class="calc-cell"><div class="lbl">四週／狀態</div><div class="val ${it.w4.startsWith('+')?'c-green':(it.w4.startsWith('-')?'c-red':'c-amber')}" style="font-size:15px;">${it.w4}</div></div>
+    `;
+    document.getElementById("dtSummary").textContent = it.summary;
+    document.getElementById("dtAction").innerHTML = `<strong>動作與條件：</strong>${it.action}`;
+    document.getElementById("dtStop").innerHTML = `<strong>認錯／風險紅線：</strong>${it.stop || "視大盤燈號與 10% 停損紀律動態調整。"}`;
+    document.getElementById("dtLink").textContent = it.link;
+  }
+
+  function renderTable() {
+    const q = searchBox.value.trim().toLowerCase();
+    const filtered = items.filter(it => {
+      const catOk = curCat === "all" || it.cat === curCat;
+      if (!catOk) return false;
+      if (!q) return true;
+      return (it.code + " " + it.name + " " + it.catLbl + " " + it.badge + " " + it.summary + " " + it.link).toLowerCase().includes(q);
+    });
+    document.getElementById("itemCount").textContent = filtered.length;
+    tbody.innerHTML = "";
+    filtered.forEach(it => {
+      const tr = document.createElement("tr");
+      tr.className = "clickable" + (it.code === curSelCode ? " selected" : "");
+      const d1c = it.d1.startsWith("+") ? "c-green" : (it.d1.startsWith("-") ? "c-red" : "c-muted");
+      const w4c = it.w4.startsWith("+") ? "c-green" : (it.w4.startsWith("-") ? "c-red" : "c-amber");
+      tr.innerHTML = `
+        <td><strong>${it.code}</strong> ${it.name}</td>
+        <td style="font-size:11.5px;color:var(--muted);">${it.catLbl}</td>
+        <td class="num">${it.price}</td>
+        <td class="num"><span class="${d1c}">${it.d1}</span> / <span class="${w4c}">${it.w4}</span></td>
+        <td><span class="pill pill-blue">${it.badge}</span></td>
+      `;
+      tr.addEventListener("click", () => {
+        showDetail(it);
+        renderTable();
+      });
+      tbody.appendChild(tr);
+    });
+    if (filtered.length > 0 && !filtered.some(x => x.code === curSelCode)) {
+      showDetail(filtered[0]);
+    }
+  }
+
+  document.querySelectorAll("#catChips .chip").forEach(ch => {
+    ch.addEventListener("click", () => {
+      document.querySelectorAll("#catChips .chip").forEach(x => x.classList.remove("active"));
+      ch.classList.add("active");
+      curCat = ch.dataset.cat;
+      renderTable();
+    });
+  });
+  searchBox.addEventListener("input", renderTable);
+  showDetail(items[0]);
+  renderTable();
+})();
+</script>
+</body>
+</html>
